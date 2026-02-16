@@ -1,0 +1,22 @@
+{
+  "name": "kitbot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "bot.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "engines": {
+    "node": "18.x"
+  },
+  "dependencies": {
+    "canvas": "^3.2.1",
+    "dotenv": "^16.6.1",
+    "mineflayer": "^4.34.0",
+    "mineflayer-pathfinder": "^2.4.5",
+    "prismarine-viewer": "^1.33.0",
+    "socks": "^2.8.7",
+    "vec3": "^0.1.10"
+  }
+}
